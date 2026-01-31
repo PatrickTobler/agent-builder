@@ -37,15 +37,15 @@
 ## Phase 3: API Routes — MCP Servers & Skills (TDD)
 > Tests first for MCP server and skill management.
 
-- [ ] **3.1** Write tests: `src/__tests__/api/mcp-servers.test.ts`
+- [x] **3.1** Write tests: `src/__tests__/api/mcp-servers.test.ts`
   - CRUD operations for MCP servers
   - Validates type-specific required fields (command for stdio, url for http)
-- [ ] **3.2** Write tests: `src/__tests__/api/skills.test.ts`
+- [x] **3.2** Write tests: `src/__tests__/api/skills.test.ts`
   - CRUD operations for skills
   - Validates required fields (name, content)
-- [ ] **3.3** Implement `src/app/api/mcp-servers/route.ts` and `src/app/api/mcp-servers/[id]/route.ts`
-- [ ] **3.4** Implement `src/app/api/skills/route.ts` and `src/app/api/skills/[id]/route.ts`
-- [ ] **3.5** Run tests → all pass
+- [x] **3.3** Implement `src/app/api/mcp-servers/route.ts` and `src/app/api/mcp-servers/[id]/route.ts`
+- [x] **3.4** Implement `src/app/api/skills/route.ts` and `src/app/api/skills/[id]/route.ts`
+- [x] **3.5** Run tests → all pass
 
 ---
 

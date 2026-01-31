@@ -10,6 +10,7 @@ export default defineConfig({
     globals: true,
     include: ["src/__tests__/**/*.test.{ts,tsx}"],
     passWithNoTests: true,
+    fileParallelism: false,
     coverage: {
       reporter: ["text", "json", "html"],
     },
