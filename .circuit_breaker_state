@@ -1,10 +1,10 @@
 {
-    "state": "HALF_OPEN",
-    "last_change": "2026-01-31T16:46:11+00:00",
-    "consecutive_no_progress": 2,
+    "state": "CLOSED",
+    "last_change": "2026-01-31T17:36:22+00:00",
+    "consecutive_no_progress": 0,
     "consecutive_same_error": 0,
-    "last_progress_loop": 0,
+    "last_progress_loop": 2,
     "total_opens": 0,
-    "reason": "Monitoring: 2 loops without progress",
+    "reason": "",
     "current_loop": 2
 }

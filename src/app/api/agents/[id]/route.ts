@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
+import { deleteEmailAddress } from "@/lib/inbound";
 
 type Params = { params: Promise<{ id: string }> };
 
@@ -68,7 +69,13 @@ export async function DELETE(_request: NextRequest, { params }: Params) {
     return NextResponse.json({ error: "Agent not found" }, { status: 404 });
   }
 
+  const emailToDelete = existing.email;
   await prisma.agent.delete({ where: { id } });
+
+  // Auto-delete email address on Inbound.new (non-blocking)
+  deleteEmailAddress(emailToDelete).catch((err) => {
+    console.error("Failed to delete Inbound.new email address:", err);
+  });
 
   return NextResponse.json({ success: true });
 }

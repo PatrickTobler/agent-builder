@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
+import { createEmailAddress } from "@/lib/inbound";
 
 export async function GET() {
   const agents = await prisma.agent.findMany({
@@ -43,6 +44,11 @@ export async function POST(request: NextRequest) {
       systemPrompt: body.systemPrompt ?? "",
       isActive: body.isActive ?? true,
     },
+  });
+
+  // Auto-create email address on Inbound.new (non-blocking)
+  createEmailAddress(agent.email).catch((err) => {
+    console.error("Failed to create Inbound.new email address:", err);
   });
 
   return NextResponse.json(agent, { status: 201 });
