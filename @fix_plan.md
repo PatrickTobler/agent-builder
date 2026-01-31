@@ -8,29 +8,29 @@
 
 - [x] **1.1** Initialize Next.js 15 project with TypeScript, Tailwind CSS v4, App Router
 - [x] **1.2** Install dependencies: `prisma`, `@prisma/client`, `inboundemail`, `vitest`, `@testing-library/react`, `@testing-library/jest-dom`, `msw`
-- [ ] **1.3** Configure Vitest for Next.js (vitest.config.ts, test setup files)
-- [ ] **1.4** Create Prisma schema with all models: Agent, McpServer, Skill, AgentMcpServer, AgentSkill, ExecutionLog
-- [ ] **1.5** Run `prisma generate` and `prisma db push` to create SQLite database
-- [ ] **1.6** Create Prisma client singleton (`src/lib/prisma.ts`) with test helper that uses test DB
-- [ ] **1.7** Create `.env` and `.env.test` files
-- [ ] **1.8** Create test utilities: DB seeding helpers, API route test helpers, cleanup between tests
+- [x] **1.3** Configure Vitest for Next.js (vitest.config.ts, test setup files)
+- [x] **1.4** Create Prisma schema with all models: Agent, McpServer, Skill, AgentMcpServer, AgentSkill, ExecutionLog
+- [x] **1.5** Run `prisma generate` and `prisma db push` to create SQLite database
+- [x] **1.6** Create Prisma client singleton (`src/lib/prisma.ts`) with test helper that uses test DB
+- [x] **1.7** Create `.env` and `.env.test` files
+- [x] **1.8** Create test utilities: DB seeding helpers, API route test helpers, cleanup between tests
 - [ ] **1.9** Create `CLAUDE.md` with project-specific instructions
-- [ ] **1.10** Verify setup: run `npx vitest run` — should find 0 tests and exit cleanly
+- [x] **1.10** Verify setup: run `npx vitest run` — should find 0 tests and exit cleanly
 
 ---
 
 ## Phase 2: API Routes — Agents (TDD)
 > Tests first for all agent CRUD operations.
 
-- [ ] **2.1** Write tests: `src/__tests__/api/agents.test.ts`
+- [x] **2.1** Write tests: `src/__tests__/api/agents.test.ts`
   - POST /api/agents — creates agent, validates required fields, rejects duplicate email
   - GET /api/agents — returns list, includes relations
   - GET /api/agents/[id] — returns single agent with MCP servers and skills
   - PUT /api/agents/[id] — updates fields, validates email uniqueness
   - DELETE /api/agents/[id] — deletes agent and cascades
-- [ ] **2.2** Implement `src/app/api/agents/route.ts` (GET, POST)
-- [ ] **2.3** Implement `src/app/api/agents/[id]/route.ts` (GET, PUT, DELETE)
-- [ ] **2.4** Run tests → all pass
+- [x] **2.2** Implement `src/app/api/agents/route.ts` (GET, POST)
+- [x] **2.3** Implement `src/app/api/agents/[id]/route.ts` (GET, PUT, DELETE)
+- [x] **2.4** Run tests → all pass
 
 ---
 

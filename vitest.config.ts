@@ -9,6 +9,7 @@ export default defineConfig({
     setupFiles: ["./src/__tests__/setup.ts"],
     globals: true,
     include: ["src/__tests__/**/*.test.{ts,tsx}"],
+    passWithNoTests: true,
     coverage: {
       reporter: ["text", "json", "html"],
     },
